@@ -36,9 +36,6 @@ scikit-learn
 seqeval
 ```
 
-You can install them using:
-`pip install -r requirements.txt`
-
 ## 🧪 Results
 
 The fine-tuned **BERTugues** model achieved the following performance after 5-fold cross-validation:
